@@ -86,3 +86,8 @@ User-requested direction supersedes the earlier no-ambient-motion and no-card-gr
 ## GradientBlinds hero correction
 
 Replaced the SVG waves with the user-provided React Bits GradientBlinds WebGL2 renderer, adapted to plain JavaScript without dependencies. Preserved the supplied shaders and interaction logic. Light mode uses lavender #D8BCEB, muted purple #9872C0, and site violet #7049AC, with a pale veil behind the name for readability. Includes responsive slat counts, pointer light, click ripples, and low-amplitude sway. Rendering idles offscreen and in hidden tabs; reduced motion renders a static frame and disables pointer animation. A CSS gradient remains when WebGL2 is unavailable.
+
+
+## React Bits preset, dark treatment
+
+The supplied exact preset now supersedes the earlier light-mode adaptation: #FF9FFC to #5227FF, lightMode false, no distortion or gradient drift, angle 20, 16 slats, and original spotlight, shine, relief, sway, speed, hover, and noise settings. Canvas renders at full opacity without a pale overlay or multiply blending. The animation occupies a 600px hero stage; white typography and pale controls sit above it, followed by dark-plum experience highlights. This preserves the component's luminous sculpted appearance and ties the purple hero to the pale lavender page below.

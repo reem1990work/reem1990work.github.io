@@ -256,16 +256,17 @@ const prepStops = stops => {
   return { flat, count };
 };
 
+// Match the supplied React Bits preset; keep its dark rendering and full color.
 const settingsRef = { current: {
-  paused: false, colorKey: 'portfolio-violet',
-  gradientColors: ['#d8bceb', '#9872c0', '#7049ac'],
-  angle: 20, noise: 0.1, blindCount: 16, blindMinWidth: 60,
-  mouseDampening: 0.22, mirrorGradient: false,
-  spotlightRadius: 0.65, spotlightSoftness: 1.2, spotlightOpacity: 0.9,
-  distortAmount: 2.5, shineDirection: 'left', lightColor: '#fef6ff',
-  perspective: 0, gradientSpeed: 0.12, shine: 0.4, relief: 0.4,
-  glow: 0.3, sway: 0.35, speed: 0.65, hoverTilt: 0.5,
-  clickEffect: 'ripple', idle: 'drift', intro: true, lightMode: true, dpr: 1.5
+  paused: false, colorKey: 'react-bits-original',
+  gradientColors: ['#FF9FFC', '#5227FF'],
+  angle: 20, noise: 0.3, blindCount: 16, blindMinWidth: 60,
+  mouseDampening: 0.15, mirrorGradient: false,
+  spotlightRadius: 0.5, spotlightSoftness: 1, spotlightOpacity: 1,
+  distortAmount: 0, shineDirection: 'left', lightColor: '#ffffff',
+  perspective: 0, gradientSpeed: 0, shine: 0.4, relief: 0.5,
+  glow: 0.4, sway: 0.35, speed: 1, hoverTilt: 0.6,
+  clickEffect: 'ripple', idle: 'drift', intro: true, lightMode: false, dpr: 2
 } };
     const container = document.querySelector('[data-gradient-blinds]');
     const canvas = container?.querySelector('canvas');

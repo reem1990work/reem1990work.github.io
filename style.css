@@ -510,8 +510,25 @@ body { font-size: 1.1875rem; line-height: 1.65; }
 }
 
 
-/* React Bits GradientBlinds: lavender light on the existing pale canvas. */
-.gradient-blinds-container { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; background: linear-gradient(115deg, #f5edf9, #dfcbee, #ede0f5); }
-.gradient-blinds-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: .8; mix-blend-mode: multiply; }
-.gradient-blinds-container::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #f5edf91a, #f5edf933 55%, #f5edf9 86%), radial-gradient(ellipse at 50% 28%, #f5edf9e6 0%, #f5edf9b3 28%, transparent 65%); }
-.hero-achievements { position: relative; background: #f5edf9e6; }
+/* React Bits dark preset: full-strength pink/violet light and sculpted slats. */
+.hero-editorial { background: #100b1c; color: #fff; padding-block: 0; }
+.gradient-blinds-container { position: absolute; inset: 0 0 auto; height: 600px; z-index: 0; overflow: hidden; pointer-events: none; background: linear-gradient(115deg, #21102d, #24124f, #100b1c); }
+.gradient-blinds-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: 1; }
+.hero-editorial .hero-copy { min-height: 600px; padding-block: 4rem; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.hero-editorial h1 { color: #fff; text-shadow: 0 2px 30px #100b1c99; }
+.hero-editorial .hero-byline { color: #f0defb; text-shadow: 0 1px 12px #100b1c; }
+.hero-editorial .hero-intro { color: #f8f0ff; text-shadow: 0 1px 12px #100b1c; }
+.hero-editorial .button-primary { color: #332047; background: #f7edff; border: 1px solid #f7edff; }
+.hero-editorial .button-primary:hover { background: #e9d6fa; }
+.hero-editorial .hero-secondary { color: #fff; border-color: #c9ade2; background: #160d2980; }
+.hero-editorial .hero-secondary:hover { background: #39234f; }
+.hero-achievements { position: relative; margin-top: 0; background: #100b1c; border-top-color: #4d365e; }
+.hero-achievement + .hero-achievement { border-color: #4d365e; }
+.hero-achievement h2 { color: #fff; }
+.hero-achievement .achievement-icon, .hero-achievement .achievement-label { color: #d9b7f4; }
+.hero-achievement .achievement-description { color: #e3d9ed; }
+@media (max-width: 34rem) {
+  .hero-editorial .hero-copy { padding-block: 3rem; }
+  .hero-editorial .hero-actions { gap: .75rem; }
+  .hero-achievement + .hero-achievement { border-top-color: #4d365e; }
+}
