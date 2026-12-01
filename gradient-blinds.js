@@ -256,17 +256,17 @@ const prepStops = stops => {
   return { flat, count };
 };
 
-// Match the supplied React Bits preset; keep its dark rendering and full color.
+// Preserve the sculpted slats with clean lavender light and restrained highlights.
 const settingsRef = { current: {
-  paused: false, colorKey: 'react-bits-original',
-  gradientColors: ['#FF9FFC', '#5227FF'],
-  angle: 20, noise: 0.3, blindCount: 16, blindMinWidth: 60,
+  paused: false, colorKey: 'fresh-lavender',
+  gradientColors: ['#d7c5ef', '#ac8cd5', '#8662b8'],
+  angle: 20, noise: 0.025, blindCount: 16, blindMinWidth: 60,
   mouseDampening: 0.15, mirrorGradient: false,
-  spotlightRadius: 0.5, spotlightSoftness: 1, spotlightOpacity: 1,
+  spotlightRadius: 0.75, spotlightSoftness: 1.3, spotlightOpacity: 0.75,
   distortAmount: 0, shineDirection: 'left', lightColor: '#ffffff',
-  perspective: 0, gradientSpeed: 0, shine: 0.4, relief: 0.5,
-  glow: 0.4, sway: 0.35, speed: 1, hoverTilt: 0.6,
-  clickEffect: 'ripple', idle: 'drift', intro: true, lightMode: false, dpr: 2
+  perspective: 0, gradientSpeed: 0, shine: 0.18, relief: 0.22,
+  glow: 0.15, sway: 0.35, speed: 0.7, hoverTilt: 0.35,
+  clickEffect: 'ripple', idle: 'drift', intro: true, lightMode: true, dpr: 2
 } };
     const container = document.querySelector('[data-gradient-blinds]');
     const canvas = container?.querySelector('canvas');

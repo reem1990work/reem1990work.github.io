@@ -510,25 +510,29 @@ body { font-size: 1.1875rem; line-height: 1.65; }
 }
 
 
-/* React Bits dark preset: full-strength pink/violet light and sculpted slats. */
-.hero-editorial { background: #100b1c; color: #fff; padding-block: 0; }
-.gradient-blinds-container { position: absolute; inset: 0 0 auto; height: 600px; z-index: 0; overflow: hidden; pointer-events: none; background: linear-gradient(115deg, #21102d, #24124f, #100b1c); }
-.gradient-blinds-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: 1; }
+/* GradientBlinds stage: original diagonal geometry on a clean lavender canvas. */
+.hero-editorial { padding-block: 0; }
+.gradient-blinds-container { position: absolute; inset: 0 0 auto; height: 600px; z-index: 0; overflow: hidden; pointer-events: none; }
+.gradient-blinds-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
 .hero-editorial .hero-copy { min-height: 600px; padding-block: 4rem; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-.hero-editorial h1 { color: #fff; text-shadow: 0 2px 30px #100b1c99; }
-.hero-editorial .hero-byline { color: #f0defb; text-shadow: 0 1px 12px #100b1c; }
-.hero-editorial .hero-intro { color: #f8f0ff; text-shadow: 0 1px 12px #100b1c; }
-.hero-editorial .button-primary { color: #332047; background: #f7edff; border: 1px solid #f7edff; }
-.hero-editorial .button-primary:hover { background: #e9d6fa; }
-.hero-editorial .hero-secondary { color: #fff; border-color: #c9ade2; background: #160d2980; }
-.hero-editorial .hero-secondary:hover { background: #39234f; }
-.hero-achievements { position: relative; margin-top: 0; background: #100b1c; border-top-color: #4d365e; }
-.hero-achievement + .hero-achievement { border-color: #4d365e; }
-.hero-achievement h2 { color: #fff; }
-.hero-achievement .achievement-icon, .hero-achievement .achievement-label { color: #d9b7f4; }
-.hero-achievement .achievement-description { color: #e3d9ed; }
+.hero-achievements { position: relative; margin-top: 0; }
 @media (max-width: 34rem) {
   .hero-editorial .hero-copy { padding-block: 3rem; }
   .hero-editorial .hero-actions { gap: .75rem; }
-  .hero-achievement + .hero-achievement { border-top-color: #4d365e; }
 }
+/* Fresh lavender art direction: keep the slat geometry, soften the lighting. */
+.hero-editorial { background: #f4edf9; color: #40364c; }
+.gradient-blinds-container { background: linear-gradient(115deg, #f4edf9, #ded0ed, #ece2f6); }
+.gradient-blinds-canvas { opacity: 1; }
+.hero-editorial h1 { color: #40364c; text-shadow: none; }
+.hero-editorial .hero-intro { color: #51405f; text-shadow: none; }
+.hero-editorial .button-primary { background: #7049ac; border-color: #7049ac; color: #fff; }
+.hero-editorial .button-primary:hover { background: #583686; border-color: #583686; }
+.hero-editorial .hero-secondary { color: #4d356b; border-color: #a58abf; background: #fef6ffb3; }
+.hero-editorial .hero-secondary:hover { background: #fef6ff; }
+.hero-achievements { background: #f4edf9; border-top-color: #d5c6e1; }
+.hero-achievement + .hero-achievement { border-color: #d5c6e1; }
+.hero-achievement h2 { color: #40364c; }
+.hero-achievement .achievement-icon, .hero-achievement .achievement-label { color: #7049ac; }
+.hero-achievement .achievement-description { color: #51455c; }
+@media (max-width: 34rem) { .hero-achievement + .hero-achievement { border-top-color: #d5c6e1; } }

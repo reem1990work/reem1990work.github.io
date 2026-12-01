@@ -91,3 +91,8 @@ Replaced the SVG waves with the user-provided React Bits GradientBlinds WebGL2 r
 ## React Bits preset, dark treatment
 
 The supplied exact preset now supersedes the earlier light-mode adaptation: #FF9FFC to #5227FF, lightMode false, no distortion or gradient drift, angle 20, 16 slats, and original spotlight, shine, relief, sway, speed, hover, and noise settings. Canvas renders at full opacity without a pale overlay or multiply blending. The animation occupies a 600px hero stage; white typography and pale controls sit above it, followed by dark-plum experience highlights. This preserves the component's luminous sculpted appearance and ties the purple hero to the pale lavender page below.
+
+
+## Fresh lavender refinement
+
+Retain the diagonal GradientBlinds geometry, pointer response, and ripple interaction. Replace the retro dark/neon treatment with clean light-mode lavender (#D7C5EF, #AC8CD5, #8662B8), very low grain (0.025), softer shine/relief, and slower light movement. Full-opacity canvas remains unobscured. Plum text and violet actions sit above the light shader; the highlights use a matching lavender surface. Remove the hero role/location byline per user request.
