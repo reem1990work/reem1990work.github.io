@@ -96,3 +96,8 @@ The supplied exact preset now supersedes the earlier light-mode adaptation: #FF9
 ## Fresh lavender refinement
 
 Retain the diagonal GradientBlinds geometry, pointer response, and ripple interaction. Replace the retro dark/neon treatment with clean light-mode lavender (#D7C5EF, #AC8CD5, #8662B8), very low grain (0.025), softer shine/relief, and slower light movement. Full-opacity canvas remains unobscured. Plum text and violet actions sit above the light shader; the highlights use a matching lavender surface. Remove the hero role/location byline per user request.
+
+
+## GradientWaves hero
+
+User-selected GradientWaves replaces earlier effects. Light mode uses site violet #845EC2, pale lavender #D3BCEA, and paper #FEF6FF, with low grain and plum text. Original wave geometry, pointer parallax, and click swell are preserved.
