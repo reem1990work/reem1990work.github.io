@@ -583,3 +583,47 @@ body { font-size: 1.1875rem; line-height: 1.65; }
   .language-picker { margin: 0; }
   .language-picker select { min-width: 6.5rem; }
 }
+
+/* Photography is the surface of each story, with type composed into the frame. */
+.highlights-list { grid-template-columns: 1.15fr 1fr 1fr; align-items: start; gap: 1.25rem; }
+.project-highlight { min-height: 33rem; border-radius: .35rem; padding: 2rem; }
+.project-highlight:nth-child(2) { margin-top: 3rem; min-height: 30rem; }
+.project-highlight:nth-child(3) { margin-top: 6rem; min-height: 27rem; }
+.project-visual::after { background: linear-gradient(180deg, transparent 10%, #24152e45 35%, #24152ee8 75%, #24152efa); }
+.project-copy h3 { max-width: 15ch; }
+.project-copy .project-category { color: #ead5ff; }
+.expertise-story, .markets-copy { position: relative; isolation: isolate; overflow: hidden; border-radius: .35rem; display: flex; flex-direction: column; justify-content: flex-end; min-height: 39rem; padding: clamp(1.75rem, 3vw, 3rem); background: #24152e; }
+.expertise-story .editorial-photo, .markets-copy .editorial-photo { position: absolute; inset: 0; margin: 0; z-index: -2; }
+.expertise-story .editorial-photo img, .markets-copy .editorial-photo img { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; object-fit: cover; object-position: center; }
+.expertise-story::after, .markets-copy::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, #21142b00 25%, #21142b75 50%, #21142bef 100%); }
+.expertise-story h2, .markets-copy h2 { color: #fff; margin-bottom: 0; max-width: 15ch; }
+.markets-copy { min-height: 43rem; }
+.markets-copy > p:last-of-type { color: #f5eefa; margin: 1.25rem 0 0; font-size: 1.1875rem; line-height: 1.7; }
+.expertise-layout, .markets-layout { align-items: center; }
+.education-section { position: relative; isolation: isolate; overflow: hidden; background: #24152e; border: 0; color: #fff; }
+.education-section .education-photo { position: absolute; inset: 0; margin: 0; z-index: -2; }
+.education-section .education-photo img { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; object-fit: cover; object-position: center; }
+.education-section::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #20132cbb, #20132ce8); }
+.education-layout { align-items: center; gap: clamp(2rem, 6vw, 6rem); }
+.education-layout h2 { color: #fff; max-width: 12ch; }
+.education-list { border-color: #dbc4ef80; }
+.education-list li { border-color: #dbc4ef60; padding-block: 1.6rem; }
+.education-list strong { color: #fff; font-size: 1.25rem; }
+.education-list span { color: #ebdff4; }
+@media (max-width: 64rem) and (min-width: 48.01rem) { .project-highlight { padding: 1.4rem; } }
+@media (max-width: 48rem) {
+  .highlights-list { grid-template-columns: 1fr; gap: 1.5rem; }
+  .project-highlight, .project-highlight:nth-child(2), .project-highlight:nth-child(3) { margin-top: 0; min-height: 29rem; padding: 2rem; }
+  .expertise-story, .markets-copy { min-height: 34rem; }
+  .education-layout { gap: 2.5rem; }
+  .education-layout h2 { max-width: none; }
+}
+
+/* Compact language choice lives with the navigation, including the mobile menu. */
+.language-picker select { min-width: 5.75rem; min-height: 40px; padding-block: .25rem; padding-inline: .65rem 1.9rem; font-size: .9rem; border-color: #cdbbdc; }
+.language-picker::after { inset-inline-end: .75rem; width: .35rem; height: .35rem; }
+@media (max-width: 48rem) {
+  .site-header.menu-open .site-nav { max-height: 23rem; }
+  .site-nav .language-picker { margin: .75rem 1.25rem 1rem; justify-self: start; }
+  .language-picker select { min-width: 6rem; min-height: 44px; }
+}
