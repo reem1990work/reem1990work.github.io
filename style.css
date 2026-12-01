@@ -424,3 +424,96 @@ h1, h2, h3, p, dd, .education-list strong, .education-list span {
   .project-highlight:hover .project-visual img { transform: none; }
   .project-highlight:hover .project-copy { translate: none; }
 }
+
+/* December refresh: legible type, image-led work, and a flowing violet hero. */
+:root { --color-ink: #40364c; --color-ink-deep: #40364c; --color-white: #40364c; --color-signal: #7650ae; --color-signal-dark: #5f3c90; }
+body { font-size: 1.1875rem; line-height: 1.65; }
+.wordmark { font-size: 1.2rem; letter-spacing: -.035em; }
+.site-nav, .footer-inner { font-size: 1rem; }
+.nav-contact, .button-primary { color: #fff; background: #7049ac; }
+.button-primary:hover { color: #fff; background: #583686; }
+.hero-editorial { position: relative; isolation: isolate; overflow: hidden; padding-top: clamp(3.5rem, 7vw, 6rem); background: #f5edf9; }
+.hero-editorial > .shell { position: relative; z-index: 1; }
+.hero-editorial .hero-byline { font-size: 1.125rem; margin-bottom: 1.5rem; color: #5f3c90; }
+.hero-editorial h1 { font-size: clamp(3.2rem, 7.8vw, 7rem); letter-spacing: -.065em; line-height: 1.08; font-weight: 500; }
+.hero-editorial .hero-intro { max-width: 43rem; font-size: clamp(1.125rem, 1.7vw, 1.35rem); color: #40364c; }
+.hero-waves { position: absolute; z-index: 0; inset: 0 0 auto; height: 42rem; overflow: hidden; pointer-events: none; }
+.hero-waves::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 35%, #f5edf9 15%, #f5edf9b8 43%, transparent 80%); }
+.hero-waves svg { width: 120%; height: 100%; margin-left: -10%; overflow: visible; fill: none; stroke-width: 22; }
+.wave { transform-origin: center; }
+.wave-one { stroke: #ab8bce; opacity: .3; animation: wave-flow 16s ease-in-out infinite alternate; }
+.wave-two { stroke: #c1a7de; opacity: .4; animation: wave-flow 20s ease-in-out -8s infinite alternate-reverse; }
+@keyframes wave-flow { from { transform: translate(-30px, -22px) rotate(-4deg); } to { transform: translate(36px, 26px) rotate(5deg); } }
+.hero-achievements { gap: 0; padding-block: 2rem; border-top: 1px solid #cbbbd8; margin-top: 4rem; }
+.hero-achievement { background: transparent; border: 0; border-radius: 0; padding: 0 1.5rem; }
+.hero-achievement + .hero-achievement { border-left: 1px solid #cbbbd8; }
+.hero-achievement .achievement-icon { margin-bottom: 1rem; }
+.hero-achievement .achievement-label, .hero-achievement .achievement-description { font-size: 1.0625rem; }
+.hero-achievement:hover { translate: none; box-shadow: none; }
+.highlights-heading { grid-template-columns: 1.2fr 1fr; gap: 2rem; margin-bottom: 2.5rem; }
+.highlights-heading h2 { max-width: none; }
+.highlights-heading > div > p { font-size: 1.1875rem; }
+.highlights-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.project-highlight { position: relative; display: flex; align-items: end; min-height: 29rem; overflow: hidden; border-radius: .75rem; padding: 1.75rem; background: #241b30; }
+.project-visual { position: absolute; inset: 0; border: 0; border-radius: 0; box-shadow: none; }
+.project-visual::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #21142b05 0%, #21142b90 33%, #21142bf5 78%); }
+.project-visual img { height: 100%; width: 100%; object-fit: cover; }
+.project-copy { position: relative; color: #fff; }
+.project-copy .project-category { font-size: 1.0625rem; color: #e1c9fa; }
+.project-copy h3 { font-size: clamp(1.6rem, 2.1vw, 2rem); color: #fff; }
+.project-copy > p:not(.project-category):not(.project-value) { font-size: 1.125rem; line-height: 1.55; margin: 0; }
+.project-highlight:hover .project-copy { translate: none; }
+.photo-disclosure, .editorial-photo figcaption { font-size: 1rem; color: #62566f; line-height: 1.5; margin-top: .85rem; }
+.photo-disclosure { margin-bottom: 0; }
+.experience-date, .experience-note { font-size: 1.0625rem; }
+.experience-main h3 > span:not(.headline-word) { font-size: 1.125rem; margin-top: .45rem; }
+.experience-entry { grid-template-columns: 9rem minmax(0,1fr); padding-block: 1.75rem; }
+.experience-note { display: none; }
+.experience-main p { max-width: 48rem; }
+.section-heading { margin-bottom: 2.5rem; }
+.section-heading h2 { max-width: 22ch; }
+.expertise-layout { gap: 4rem; grid-template-columns: 1fr 1fr; align-items: center; }
+.expertise-story h2 { max-width: 16ch; }
+.expertise-list p { color: #40364c; }
+.expertise-list article { padding-block: 1.5rem; }
+.editorial-photo { margin: 2rem 0 0; }
+.editorial-photo img { display: block; width: 100%; aspect-ratio: 3/2; height: auto; object-fit: cover; border-radius: .6rem; }
+.markets-layout { gap: 4rem; align-items: center; }
+.markets-copy h2 { max-width: 18ch; }
+.market-ledger dt { font-size: 1.0625rem; }
+.market-ledger dd { font-size: 1.1875rem; font-weight: 500; line-height: 1.6; }
+.education-list strong, .education-list span { font-size: 1.125rem; }
+.education-list li { grid-template-columns: 1fr; gap: .35rem; }
+.contact-section h2 { max-width: 16ch; }
+.contact-email { font-size: clamp(1.25rem, 2.2vw, 2rem); letter-spacing: -.035em; }
+.copy-status { font-size: 1rem; }
+@media (max-width: 64rem) {
+  .highlights-list { gap: 1rem; }
+  .project-highlight { padding: 1.35rem; min-height: 30rem; }
+  .hero-achievements { row-gap: 2rem; }
+  .hero-achievement:nth-child(3) { border-left: 0; }
+  .expertise-layout, .markets-layout { gap: 2.5rem; }
+}
+@media (max-width: 48rem) {
+  .shell { width: calc(100% - 2.5rem); }
+  .hero-editorial h1 { font-size: clamp(3.1rem, 10vw, 5rem); }
+  .hero-editorial .hero-intro br { display: none; }
+  .hero-waves { height: 36rem; }
+  .highlights-heading, .highlights-list, .expertise-layout, .markets-layout { grid-template-columns: 1fr; }
+  .project-highlight { min-height: 26rem; padding: 2rem; }
+  .project-copy h3 { font-size: 2rem; }
+  .project-copy { max-width: 32rem; }
+  .experience-entry { grid-template-columns: 1fr; }
+  .section-heading h2 { max-width: none; }
+  .contact-layout { gap: 2rem; }
+}
+@media (max-width: 34rem) {
+  .hero-achievements { grid-template-columns: 1fr; }
+  .hero-achievement { padding: 1.25rem 0; }
+  .hero-achievement + .hero-achievement { border-left: 0; border-top: 1px solid #cbbbd8; }
+  .hero-achievements { row-gap: 0; }
+  .hero-achievement .achievement-icon { display: none; }
+  .hero-achievement .achievement-label { margin-bottom: .4rem; }
+  .footer-inner { flex-direction: column; gap: .4rem; }
+}
+@media (prefers-reduced-motion: reduce) { .wave { animation: none; } }

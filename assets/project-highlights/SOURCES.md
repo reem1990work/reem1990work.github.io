@@ -7,3 +7,10 @@ These stock photographs illustrate work themes; they are not client or project p
 - Paid media: Myriam Jessier — https://unsplash.com/photos/eveI7MOcSmw — https://images.unsplash.com/photo-1599658880436-c61792e70672
 
 Source: Unsplash. License: https://unsplash.com/license
+
+
+Additional illustrative photography (stored locally in assets/):
+- office-collaboration.jpg: https://images.unsplash.com/photo-1522071820081-009f0129c71c
+- marketing-workshop.jpg: https://images.unsplash.com/photo-1531482615713-2afd69097998
+
+These are editorial illustrations, not photographs of Reem, her team, or her client projects.

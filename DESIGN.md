@@ -76,3 +76,8 @@ The Dust palette uses violet `#845EC2`, plum `#4B4453`, muted lavender `#B0A8B9`
 
 - `slop:identical-card-grid`, `slop:split-hero-reflex`, `slop:stock-close`, `slop:ai-palette`, `slop:category-hue`, `slop:gradient-text`, `slop:emoji-icon`, `slop:scroll-reveal-all`, `slop:generic-claims`.
 - Decorative movement, looping status indicators, and dead controls.
+
+
+## December 2026 refresh
+
+User-requested direction supersedes the earlier no-ambient-motion and no-card-grid guidance: a full-name hero with slow violet SVG waves and three photographic work cards in one desktop row. Mobile stacks the cards. Sora remains the display face; Source Sans 3 body copy is 19px, with supporting text generally 16?18px. Palette: lavender paper #FEF6FF, hero #F5EDF9, plum ink #40364C, violet #7650AE, deep violet #5F3C90. Motion is limited to subtle transform-based hero waves and interactive feedback; reduced motion stops the waves. Repeated lower-page copy is consolidated; office photography supports the expertise and regional sections. No results or credentials were invented.
