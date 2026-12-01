@@ -543,3 +543,12 @@ body { font-size: 1.1875rem; line-height: 1.65; }
 .hero-editorial, .hero-achievements { background: #fef6ff; }
 .hero-editorial h1 { color: #40364c; text-shadow: none; }
 .hero-editorial .hero-intro { color: #40364c; text-shadow: none; }
+
+/* Consistent section rhythm and direct contact links. */
+.section-space, .contact-section { padding-block: clamp(4.5rem, 8vw, 7.5rem); }
+.contact-layout { align-items: start; gap: clamp(2rem, 7vw, 7rem); }
+.contact-actions { gap: 1.25rem; }
+.contact-phone, .contact-email { display: inline-flex; align-items: center; gap: .75rem; min-height: 44px; font-family: var(--font-body); font-size: clamp(1.25rem, 2.2vw, 1.75rem); font-weight: 600; line-height: 1.35; letter-spacing: 0; }
+.contact-phone { color: #7049ac; }
+.contact-actions .icon { width: 1.15em; height: 1.15em; }
+@media (max-width: 48rem) { .contact-layout { gap: 2rem; } .contact-actions { gap: .75rem; } }

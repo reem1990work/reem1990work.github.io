@@ -4,8 +4,6 @@
   const header = document.querySelector('[data-header]');
   const menuButton = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.site-nav');
-  const copyButton = document.querySelector('[data-copy-email]');
-  const copyStatus = document.querySelector('[data-copy-status]');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // Keep touch gestures native and use Lenis only when motion is allowed.
@@ -58,19 +56,6 @@
     });
   }
 
-  const copyEmail = async () => {
-    const address = copyButton?.dataset.copyEmail;
-    if (!address || !copyStatus) return;
-
-    try {
-      await navigator.clipboard.writeText(address);
-      copyStatus.textContent = 'Email address copied.';
-    } catch {
-      copyStatus.textContent = `Copy this email: ${address}`;
-    }
-  };
-
-  copyButton?.addEventListener('click', copyEmail);
   document.querySelector('[data-year]').textContent = new Date().getFullYear();
 
   document.querySelectorAll('a, button').forEach((control) => {
