@@ -81,3 +81,8 @@ The Dust palette uses violet `#845EC2`, plum `#4B4453`, muted lavender `#B0A8B9`
 ## December 2026 refresh
 
 User-requested direction supersedes the earlier no-ambient-motion and no-card-grid guidance: a full-name hero with slow violet SVG waves and three photographic work cards in one desktop row. Mobile stacks the cards. Sora remains the display face; Source Sans 3 body copy is 19px, with supporting text generally 16?18px. Palette: lavender paper #FEF6FF, hero #F5EDF9, plum ink #40364C, violet #7650AE, deep violet #5F3C90. Motion is limited to subtle transform-based hero waves and interactive feedback; reduced motion stops the waves. Repeated lower-page copy is consolidated; office photography supports the expertise and regional sections. No results or credentials were invented.
+
+
+## GradientBlinds hero correction
+
+Replaced the SVG waves with the user-provided React Bits GradientBlinds WebGL2 renderer, adapted to plain JavaScript without dependencies. Preserved the supplied shaders and interaction logic. Light mode uses lavender #D8BCEB, muted purple #9872C0, and site violet #7049AC, with a pale veil behind the name for readability. Includes responsive slat counts, pointer light, click ripples, and low-amplitude sway. Rendering idles offscreen and in hidden tabs; reduced motion renders a static frame and disables pointer animation. A CSS gradient remains when WebGL2 is unavailable.

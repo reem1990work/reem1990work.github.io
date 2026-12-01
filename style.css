@@ -437,13 +437,6 @@ body { font-size: 1.1875rem; line-height: 1.65; }
 .hero-editorial .hero-byline { font-size: 1.125rem; margin-bottom: 1.5rem; color: #5f3c90; }
 .hero-editorial h1 { font-size: clamp(3.2rem, 7.8vw, 7rem); letter-spacing: -.065em; line-height: 1.08; font-weight: 500; }
 .hero-editorial .hero-intro { max-width: 43rem; font-size: clamp(1.125rem, 1.7vw, 1.35rem); color: #40364c; }
-.hero-waves { position: absolute; z-index: 0; inset: 0 0 auto; height: 42rem; overflow: hidden; pointer-events: none; }
-.hero-waves::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 35%, #f5edf9 15%, #f5edf9b8 43%, transparent 80%); }
-.hero-waves svg { width: 120%; height: 100%; margin-left: -10%; overflow: visible; fill: none; stroke-width: 22; }
-.wave { transform-origin: center; }
-.wave-one { stroke: #ab8bce; opacity: .3; animation: wave-flow 16s ease-in-out infinite alternate; }
-.wave-two { stroke: #c1a7de; opacity: .4; animation: wave-flow 20s ease-in-out -8s infinite alternate-reverse; }
-@keyframes wave-flow { from { transform: translate(-30px, -22px) rotate(-4deg); } to { transform: translate(36px, 26px) rotate(5deg); } }
 .hero-achievements { gap: 0; padding-block: 2rem; border-top: 1px solid #cbbbd8; margin-top: 4rem; }
 .hero-achievement { background: transparent; border: 0; border-radius: 0; padding: 0 1.5rem; }
 .hero-achievement + .hero-achievement { border-left: 1px solid #cbbbd8; }
@@ -498,7 +491,6 @@ body { font-size: 1.1875rem; line-height: 1.65; }
   .shell { width: calc(100% - 2.5rem); }
   .hero-editorial h1 { font-size: clamp(3.1rem, 10vw, 5rem); }
   .hero-editorial .hero-intro br { display: none; }
-  .hero-waves { height: 36rem; }
   .highlights-heading, .highlights-list, .expertise-layout, .markets-layout { grid-template-columns: 1fr; }
   .project-highlight { min-height: 26rem; padding: 2rem; }
   .project-copy h3 { font-size: 2rem; }
@@ -516,4 +508,10 @@ body { font-size: 1.1875rem; line-height: 1.65; }
   .hero-achievement .achievement-label { margin-bottom: .4rem; }
   .footer-inner { flex-direction: column; gap: .4rem; }
 }
-@media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
+
+
+/* React Bits GradientBlinds: lavender light on the existing pale canvas. */
+.gradient-blinds-container { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; background: linear-gradient(115deg, #f5edf9, #dfcbee, #ede0f5); }
+.gradient-blinds-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: .8; mix-blend-mode: multiply; }
+.gradient-blinds-container::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #f5edf91a, #f5edf933 55%, #f5edf9 86%), radial-gradient(ellipse at 50% 28%, #f5edf9e6 0%, #f5edf9b3 28%, transparent 65%); }
+.hero-achievements { position: relative; background: #f5edf9e6; }
