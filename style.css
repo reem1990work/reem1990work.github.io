@@ -557,8 +557,8 @@ body { font-size: 1.1875rem; line-height: 1.65; }
 .language-picker { margin-inline-start: auto; margin-inline-end: 1.5rem; }
 .language-picker select { min-height: 44px; border: 1px solid #b9a7c9; border-radius: .35rem; padding: .4rem .6rem; background: #fef6ff; color: #4b4453; font: inherit; font-size: 1rem; cursor: pointer; }
 .language-picker select:focus-visible { outline: 3px solid #845ec2; outline-offset: 4px; }
-[dir="rtl"] body { font-family: "Noto Sans Arabic", sans-serif; }
-[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] .wordmark { font-family: "Noto Sans Arabic", sans-serif; letter-spacing: 0; line-height: 1.4; }
+[dir="rtl"] body { font-family: "IBM Plex Sans Arabic", sans-serif; }
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] .wordmark { font-family: "IBM Plex Sans Arabic", sans-serif; letter-spacing: 0; line-height: 1.4; }
 [dir="rtl"] .hero-editorial h1 { line-height: 1.4; }
 [dir="rtl"] .hero-achievement + .hero-achievement { border-left: 0; border-right: 1px solid #d5c6e1; }
 [dir="rtl"] .contact-email, [dir="rtl"] .contact-phone { font-family: "Source Sans 3", sans-serif; }
@@ -566,3 +566,20 @@ body { font-size: 1.1875rem; line-height: 1.65; }
 @media (max-width: 64rem) { [dir="rtl"] .hero-achievement:nth-child(3) { border-right: 0; } }
 @media (max-width: 34rem) { [dir="rtl"] .hero-achievement + .hero-achievement { border-right: 0; } }
 @media (max-width: 48rem) { .language-picker { margin-inline-end: .5rem; } }
+
+/* Final bilingual header: navigation precedes the language control. */
+.header-inner { gap: 1.5rem; }
+.site-nav { margin-inline-start: auto; }
+.language-picker { margin: 0; flex: none; position: relative; }
+.language-picker select { appearance: none; -webkit-appearance: none; min-width: 7.5rem; padding-block: .55rem; padding-inline: 1rem 2.5rem; font-family: "IBM Plex Sans Arabic", "Source Sans 3", sans-serif; line-height: 1.5; }
+.language-picker::after { content: ''; position: absolute; inset-inline-end: 1rem; top: 45%; width: .4rem; height: .4rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); pointer-events: none; }
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 { font-weight: 600; }
+[dir="rtl"] .hero-editorial h1 { font-size: clamp(3rem, 7vw, 6rem); }
+[dir="rtl"] .hero-intro { line-height: 1.9; }
+@media (max-width: 48rem) {
+  .header-inner { gap: .75rem; }
+  .menu-toggle { margin-inline-start: auto; }
+  .site-nav { margin-inline-start: 0; }
+  .language-picker { margin: 0; }
+  .language-picker select { min-width: 6.5rem; }
+}
