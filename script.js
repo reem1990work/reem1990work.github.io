@@ -44,14 +44,14 @@
     menuButton.addEventListener('click', () => {
       const isOpen = header.classList.toggle('menu-open');
       menuButton.setAttribute('aria-expanded', String(isOpen));
-      menuButton.querySelector('.sr-only').textContent = isOpen ? 'Close navigation' : 'Open navigation';
+      menuButton.querySelector('.sr-only').textContent = document.documentElement.lang === 'ar' ? (isOpen ? 'إغلاق القائمة' : 'فتح القائمة') : (isOpen ? 'Close navigation' : 'Open navigation');
     });
 
     nav.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', () => {
         header.classList.remove('menu-open');
         menuButton.setAttribute('aria-expanded', 'false');
-        menuButton.querySelector('.sr-only').textContent = 'Open navigation';
+        menuButton.querySelector('.sr-only').textContent = document.documentElement.lang === 'ar' ? 'فتح القائمة' : 'Open navigation';
       });
     });
   }

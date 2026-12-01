@@ -18,3 +18,5 @@ These are editorial illustrations, not photographs of Reem, her team, or her cli
 - Baghdad business meeting: https://www.pexels.com/photo/professional-business-meeting-in-modern-office-baghdad-34817418/ ? khezez | ????
 - Office presentation: https://www.pexels.com/photo/women-presenting-in-the-office-8154792/ ? Cedric Fauntleroy
 License: https://www.pexels.com/license/
+
+- Learning section library image: https://images.unsplash.com/photo-1497633762265-9d179a990aa6 (Unsplash License)

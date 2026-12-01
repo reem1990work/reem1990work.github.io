@@ -552,3 +552,17 @@ body { font-size: 1.1875rem; line-height: 1.65; }
 .contact-phone { color: #7049ac; }
 .contact-actions .icon { width: 1.15em; height: 1.15em; }
 @media (max-width: 48rem) { .contact-layout { gap: 2rem; } .contact-actions { gap: .75rem; } }
+
+/* Language control and Arabic reading direction. */
+.language-picker { margin-inline-start: auto; margin-inline-end: 1.5rem; }
+.language-picker select { min-height: 44px; border: 1px solid #b9a7c9; border-radius: .35rem; padding: .4rem .6rem; background: #fef6ff; color: #4b4453; font: inherit; font-size: 1rem; cursor: pointer; }
+.language-picker select:focus-visible { outline: 3px solid #845ec2; outline-offset: 4px; }
+[dir="rtl"] body { font-family: "Noto Sans Arabic", sans-serif; }
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] .wordmark { font-family: "Noto Sans Arabic", sans-serif; letter-spacing: 0; line-height: 1.4; }
+[dir="rtl"] .hero-editorial h1 { line-height: 1.4; }
+[dir="rtl"] .hero-achievement + .hero-achievement { border-left: 0; border-right: 1px solid #d5c6e1; }
+[dir="rtl"] .contact-email, [dir="rtl"] .contact-phone { font-family: "Source Sans 3", sans-serif; }
+[dir="rtl"] .highlights-heading { grid-template-columns: 1fr; }
+@media (max-width: 64rem) { [dir="rtl"] .hero-achievement:nth-child(3) { border-right: 0; } }
+@media (max-width: 34rem) { [dir="rtl"] .hero-achievement + .hero-achievement { border-right: 0; } }
+@media (max-width: 48rem) { .language-picker { margin-inline-end: .5rem; } }
