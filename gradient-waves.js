@@ -237,11 +237,11 @@ const prefersReduced = () =>
   typeof window !== 'undefined' && (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false);
 
 const settingsRef = { current: {
- horizon: [0.518, 0.369, 0.761], wave: [0.827, 0.737, 0.918], crest: [0.996, 0.965, 1],
+ horizon: [0.518, 0.369, 0.761], wave: [0.68, 0.54, 0.83], crest: [0.996, 0.965, 1],
  paper: [0.996, 0.965, 1], lightMode: true, speed: 0.4, amplitude: 2.5,
  waveScale: 0.6, waveRatio: 0.9, swell: 35, turbulence: 20, tilt: 64 * Math.PI / 180,
  zoom: 1, height: 5.5, fogDepth: 15, relief: 1, lightAngle: 120 * Math.PI / 180,
- sheen: 0, brightness: 1, opacity: 1, grain: 0.025, steps: QUALITY.medium,
+ sheen: 0, brightness: 1.3, opacity: 1, grain: 0.025, steps: QUALITY.medium,
  intro: true, mouseInteraction: true, parallaxStrength: 0.5, mouseStrength: 0.6,
  swellOnClick: true, paused: false, dpr: 1.5
 } };
