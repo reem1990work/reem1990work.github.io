@@ -14,3 +14,7 @@ Additional illustrative photography (stored locally in assets/):
 - marketing-workshop.jpg: https://images.unsplash.com/photo-1531482615713-2afd69097998
 
 These are editorial illustrations, not photographs of Reem, her team, or her client projects.
+
+- Baghdad business meeting: https://www.pexels.com/photo/professional-business-meeting-in-modern-office-baghdad-34817418/ ? khezez | ????
+- Office presentation: https://www.pexels.com/photo/women-presenting-in-the-office-8154792/ ? Cedric Fauntleroy
+License: https://www.pexels.com/license/
